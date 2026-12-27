@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <cache-path
+        name="ocr_captures"
+        path="ocr_captures/" />
+    <cache-path
+        name="exports"
+        path="exports/" />
+    <external-files-path
+        name="hasini_reports"
+        path="Documents/HasiniReports/" />
+    <files-path
+        name="hasini_internal_reports"
+        path="HasiniReports/" />
+</paths>

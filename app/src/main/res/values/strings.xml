@@ -1,0 +1,230 @@
+<resources>
+    <string name="app_name">Hasini</string>
+    <string name="accessibility_service_label">Hasini Control Service</string>
+    <string name="accessibility_service_description">Allows Hasini to click on-screen buttons by text, scroll, navigate back/home, type text, and read screen labels solely in response to your voice commands in Telugu or English. Screen content is never stored or uploaded to third parties.</string>
+
+    <!-- Navigation -->
+    <string name="nav_agent">Agent</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Status -->
+    <string name="status_service_on">Control Active</string>
+    <string name="status_service_off">Enable Control</string>
+    <string name="status_mic_listening">Listening…</string>
+    <string name="status_ai_thinking">Thinking with Gemini…</string>
+    <string name="status_executing">Executing actions…</string>
+    <string name="status_speaking">Speaking reply…</string>
+    <string name="status_ready">Tap orb to speak</string>
+    <string name="status_listening_jarvis">Listening for \'Hasini\'...</string>
+
+    <!-- Actions & Labels -->
+    <string name="hint_command_input">Type or speak in English or తెలుగు…</string>
+    <string name="cd_voice_orb">Voice command microphone button</string>
+    <string name="cd_send_command">Send command</string>
+    <string name="cd_stop_speaking">Stop speaking</string>
+    <string name="cd_clear_history">Clear history</string>
+    <string name="cd_delete_item">Delete command entry</string>
+    <string name="cd_replay_item">Replay command</string>
+    <string name="cd_toggle_json">Toggle JSON action plan</string>
+
+    <!-- Disclosure Dialog -->
+    <string name="disclosure_title">Enable Phone Control</string>
+    <string name="disclosure_body">Hasini uses Android\'s AccessibilityService strictly to perform actions you ask for by voice — clicking buttons by text, scrolling, going back or home, typing text, and opening apps like WhatsApp, YouTube, Phone, and Settings.\n\nNo passwords, keystrokes, or personal data are collected or shared. You can turn this off anytime in Android Settings.</string>
+    <string name="disclosure_accept">Open Settings</string>
+    <string name="disclosure_cancel">Not Now</string>
+
+    <!-- Quick Actions -->
+    <string name="quick_controls_title">Quick Controls</string>
+    <string name="quick_apps_title">Launch Apps</string>
+    <string name="action_home">Home</string>
+    <string name="action_back">Back</string>
+    <string name="action_scroll_down">Scroll Down</string>
+    <string name="action_scroll_up">Scroll Up</string>
+    <string name="action_recents">Recents</string>
+    <string name="action_notifications">Alerts</string>
+    <string name="app_whatsapp">WhatsApp</string>
+    <string name="app_youtube">YouTube</string>
+    <string name="app_phone">Phone</string>
+    <string name="app_settings">Settings</string>
+
+    <!-- History -->
+    <string name="history_title">Command History</string>
+    <string name="history_empty_title">No commands yet</string>
+    <string name="history_empty_subtitle">Speak or type a command in Telugu or English on the Agent tab to see executed JSON actions here.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Voice Settings</string>
+    <string name="settings_language">Voice &amp; Reply Language</string>
+    <string name="settings_auto_speak">Auto-Speak Replies</string>
+    <string name="settings_auto_speak_desc">Read agent replies aloud using TextToSpeech</string>
+    <string name="settings_always_ai">Always Use Gemini AI</string>
+    <string name="settings_always_ai_desc">Route even simple commands through Gemini to inspect full JSON plans</string>
+    <string name="settings_speech_rate">Speech Rate</string>
+    <string name="settings_test_voice">Test Voice</string>
+    <string name="settings_mic_permission">Microphone Permission</string>
+    <string name="settings_mic_granted">Granted</string>
+    <string name="settings_mic_grant">Grant Access</string>
+    <string name="settings_accessibility">Accessibility Control</string>
+    <string name="settings_accessibility_enabled">Connected &amp; Ready</string>
+    <string name="settings_accessibility_disabled">Required for clicks, scrolling &amp; navigation</string>
+    <string name="settings_gemini_title">Gemini API Key (Optional)</string>
+    <string name="settings_gemini_hint">Paste your free Gemini API key (AIza…)</string>
+    <string name="settings_gemini_desc">Used directly with an active Gemini Flash model (auto-fallback supported) for live Google Search and multi-step commands. Saved privately on this device. All local commands work offline without a key.</string>
+    <string name="settings_gemini_save">Save Key</string>
+    <string name="settings_gemini_test">Test Key</string>
+    <string name="settings_gemini_clear">Clear</string>
+    <string name="cd_toggle_api_key_visibility">Toggle API key visibility</string>
+    <string name="wake_channel_name">Hasini Wake Word</string>
+    <string name="wake_channel_desc">Shows when Hasini is listening hands-free for your wake word</string>
+    <string name="wake_notif_title">Listening for Hasini</string>
+    <string name="wake_notif_listening">Say \"Hasini\" or \"Hey Hasini\" anytime</string>
+    <string name="wake_notif_listen">Listen</string>
+    <string name="wake_notif_payment_mode">Payment Mode</string>
+    <string name="wake_notif_stop">Stop Mic</string>
+    <string name="wake_prompt_spoken">Sare mama</string>
+    <string name="settings_wake_title">Hands-Free Wake Word</string>
+    <string name="settings_wake_desc">Hands-free background mode. Say \"Hasini\" or your custom wake word — hears your custom greeting then runs your Telugu or English command automatically.</string>
+
+    <!-- New Quick Controls -->
+    <string name="action_flashlight">Torch</string>
+    <string name="action_wifi">Wi-Fi</string>
+    <string name="action_lock">Lock</string>
+
+    <!-- Installed Apps Scanner -->
+    <string name="settings_apps_title">Installed Apps Control</string>
+    <string name="settings_apps_rescan">Rescan Apps</string>
+    <string name="settings_apps_desc">Dynamically matched via PackageManager in Telugu and English (Pay, WA, Insta, YT, banking apps).</string>
+
+    <!-- Owner Voice Profile & Verification -->
+    <string name="settings_owner_title">Owner Voice Profile</string>
+    <string name="settings_owner_desc">Protects sensitive actions (WhatsApp messages, uninstalling apps, banking/payment apps like PhonePe/GPay/HDFC, and locking the phone) with your secret voice passphrase. Stored locally as a salted SHA-256 hash.</string>
+    <string name="settings_owner_name_hint">Owner name (e.g., Ravi)</string>
+    <string name="settings_owner_phrase_hint">Secret voice passphrase</string>
+    <string name="settings_owner_record">Speak</string>
+    <string name="settings_owner_save">Save Profile</string>
+    <string name="settings_owner_guard_label">Require verification for sensitive actions</string>
+    <string name="settings_owner_clear">Clear Profile</string>
+    <string name="cd_record_passphrase">Record secret passphrase by voice</string>
+    <string name="cd_toggle_passphrase_visibility">Toggle passphrase visibility</string>
+
+    <string name="verify_dialog_title">Owner Verification Required</string>
+    <string name="verify_dialog_hint">Speak or type your secret passphrase</string>
+    <string name="verify_dialog_confirm">Verify &amp; Run</string>
+    <string name="verify_dialog_cancel">Cancel</string>
+    <string name="verify_dialog_error">Passphrase did not match. Action blocked.</string>
+    <string name="owner_guard_active">Guard On</string>
+
+    <!-- Conversational Memory & Floating Status Pill -->
+    <string name="conversation_title">Conversation Memory (Last 10 Turns)</string>
+    <string name="conversation_clear">Clear</string>
+    <string name="confirm_dialog_title">Confirm Sensitive Action</string>
+    <string name="confirm_dialog_button">Confirm &amp; Run</string>
+
+    <!-- Personal Tools Permissions -->
+    <string name="settings_tools_title">Personal Tools</string>
+    <string name="settings_tools_desc">Enables contact lookup, direct phone calls, and SMS from your voice commands.</string>
+    <string name="settings_tools_grant">Grant</string>
+
+    <!-- Accessibility Recovery Banner & Contacts Notice -->
+    <string name="accessibility_banner_disconnected_title">Accessibility was turned off</string>
+    <string name="accessibility_banner_disconnected_desc">Android stopped Hasini Control Service. Tap to turn it back on in Settings.</string>
+    <string name="accessibility_banner_disabled_title">Accessibility Control is off</string>
+    <string name="accessibility_banner_disabled_desc">Enable Hasini Control Service to click, scroll, and automate apps.</string>
+    <string name="accessibility_banner_button">Open Settings</string>
+    <string name="contacts_permission_denied_te">దయచేసి సెట్టింగ్స్‌లో కాంటాక్ట్స్ అనుమతిని ఆన్ చేయండి.</string>
+
+    <!-- Gemini Diagnostics -->
+    <string name="settings_diagnostics_title">Diagnostics / Last API Error</string>
+    <string name="settings_diagnostics_empty">No recent API errors recorded.</string>
+    <string name="settings_diagnostics_clear">Clear Log</string>
+
+    <!-- Preferred AI Engine & Groq API Key -->
+    <string name="settings_ai_engine_title">Preferred AI Engine</string>
+    <string name="settings_ai_engine_desc">Auto routes simple commands offline, uses Groq for fast text replies, falls back to Groq when Gemini is busy, and keeps Gemini for Screen Vision.</string>
+    <string name="settings_engine_auto">Auto</string>
+    <string name="settings_engine_gemini">Gemini</string>
+    <string name="settings_engine_groq">Groq</string>
+    <string name="settings_groq_title">Groq API Key (Optional)</string>
+    <string name="settings_groq_hint">Paste your free Groq API key (gsk_…)</string>
+    <string name="settings_groq_desc">Automatically picks an active free chat model from your Groq account for fast text responses and fallback when Gemini is busy or slow. Saved privately on this device.</string>
+    <string name="settings_groq_save">Save Key</string>
+    <string name="settings_groq_test">Test Key</string>
+    <string name="settings_groq_clear">Clear</string>
+
+    <!-- Register My Voice (Speaker Lock) -->
+    <string name="settings_speaker_title">Register My Voice</string>
+    <string name="settings_speaker_desc">Record 3 short samples (say your wake word) to save a lightweight local voice fingerprint on this device. No audio is uploaded or saved.</string>
+    <string name="settings_speaker_lock_label">Only respond to my voice</string>
+    <string name="settings_speaker_sensitivity_label">Match Sensitivity</string>
+    <string name="settings_speaker_lock_hint_unregistered">Record 3 samples above to enable</string>
+    <string name="settings_speaker_clear">Clear</string>
+    <string name="settings_speaker_rerecord">Re-record</string>
+
+    <!-- Quick Local Shortcuts -->
+    <string name="settings_shortcuts_title">Quick Local Shortcuts (0ms)</string>
+    <string name="settings_shortcuts_desc">Save custom voice shortcuts like \"Amma\" to a phone number or \"Office\" to a map link. Matched instantly offline without calling Gemini or Groq.</string>
+    <string name="settings_shortcuts_trigger_hint">Voice trigger (e.g., Amma or Office)</string>
+    <string name="settings_shortcuts_target_hint">Phone number, map link, URL, or app name</string>
+    <string name="settings_shortcuts_add">Add Shortcut</string>
+    <string name="settings_shortcuts_empty">No custom shortcuts saved yet.</string>
+
+    <!-- Notification Listener & Power Features -->
+    <string name="notification_listener_label">Hasini Message Reader</string>
+    <string name="settings_notif_reader_title">WhatsApp &amp; SMS Voice Reader</string>
+    <string name="settings_notif_reader_desc">Say \"Read WhatsApp messages\" or \"WhatsApp messages chaduvu\" to hear recent messages, and \"Reply [message]\" to send a quick reply without opening the app. Messages stay in memory only.</string>
+    <string name="settings_notif_reader_connected">Connected • %1$d recent in memory</string>
+    <string name="settings_notif_reader_disabled">Enable Notification Access to read &amp; reply</string>
+    <string name="settings_notif_reader_enable">Enable Access</string>
+    <string name="settings_notif_reader_manage">Open Settings</string>
+    <string name="settings_notif_reader_clear">Clear</string>
+
+    <string name="settings_routines_title">Voice Routines (Macros)</string>
+    <string name="settings_routines_desc">Say \"Night mode\", \"Driving mode\", or create custom multi-step voice macros.</string>
+    <string name="settings_routines_name_hint">Routine name (e.g., Study mode)</string>
+    <string name="settings_routines_value_hint">Value (e.g., 20, silent, Maps)</string>
+    <string name="settings_routines_add_step">Add Step</string>
+    <string name="settings_routines_save">Save Routine</string>
+
+    <string name="settings_notes_expenses_title">Notes &amp; Expenses Logger</string>
+    <string name="settings_notes_expenses_desc">Say \"Petrol 500 rasi pettu\", \"Note: pay bill tomorrow\", \"Today\'s expenses\", or \"Ee nela total karchu entha\". Stored offline on this device.</string>
+    <string name="settings_notes_expenses_empty">No notes or expenses logged yet.</string>
+    <string name="cd_export_csv">Export notes and expenses as CSV</string>
+
+    <string name="settings_battery_alerts_title">Battery &amp; Charging Voice Alerts</string>
+    <string name="settings_battery_alerts_desc">Speaks a short Telugu/English alert once per charge cycle when charging reaches your target.</string>
+    <string name="settings_battery_target_label">Alert Target</string>
+    <string name="settings_charger_alerts_label">Charger connect / disconnect alerts</string>
+
+    <string name="settings_backup_title">Backup &amp; Restore (JSON)</string>
+    <string name="settings_backup_desc">Export or import notes, expenses, routines, shortcuts, Wi-Fi/TV devices, voice aliases, offline Q&amp;A, and UI/mic settings. API keys are never included.</string>
+    <string name="settings_backup_export">Export Backup (JSON)</string>
+    <string name="settings_backup_import">Import Backup</string>
+    <string name="settings_morning_briefing_run">Play Morning Briefing</string>
+
+    <!-- Personal Long-Term Memory & Smart Clipboard -->
+    <string name="settings_memory_title">Personal Long-Term Memory</string>
+    <string name="settings_memory_desc">Say \"Remember that…\" or \"Idi gurtupettuko: …\". Relevant saved facts are recalled offline or injected into AI answers automatically.</string>
+    <string name="settings_memory_hint">Add a personal fact (e.g., Bike number TS09 AB 1234)</string>
+    <string name="settings_memory_add">Remember</string>
+    <string name="settings_memory_clear">Clear All</string>
+    <string name="settings_memory_empty">No personal facts remembered yet.</string>
+    <string name="cd_delete_memory_fact">Delete saved memory</string>
+
+    <string name="settings_clipboard_title">Smart Clipboard History</string>
+    <string name="settings_clipboard_desc">Opt-in, in-memory only (last 10 snippets). Never polls in the background. Say \"Read my clipboard\", \"Summarize what I copied\", or \"Paste my last copied text\".</string>
+    <string name="settings_clipboard_enable">Enable clipboard helper</string>
+    <string name="settings_clipboard_capture">Capture Clipboard</string>
+    <string name="settings_clipboard_clear">Clear</string>
+    <string name="settings_clipboard_empty">No copied snippets captured yet.</string>
+    <string name="cd_delete_clipboard_snippet">Delete clipboard snippet</string>
+
+    <!-- Custom Agent Name / Wake Word -->
+    <string name="settings_agent_name_label">Agent Name / Wake Word</string>
+    <string name="settings_agent_name_hint">e.g., Hasini, Friday, Nova, Buddy</string>
+    <string name="settings_agent_name_save">Save</string>
+    <string name="settings_agent_name_reset">Reset to Hasini</string>
+    <string name="settings_agent_greeting_label">Custom Greeting Reply</string>
+    <string name="settings_agent_greeting_hint">e.g., Sare mama, Yes buddy, Cheppu guru</string>
+    <string name="settings_agent_greeting_reset">Reset greeting</string>
+</resources>

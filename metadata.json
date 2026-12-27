@@ -1,0 +1,6 @@
+{
+  "name": "Hasini AI",
+  "description": "Hasini AI: Telugu-first autonomous Android assistant with user-approved multi-app automation, persistent local memory, restart-safe task journaling, screen verification, and self-recovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
